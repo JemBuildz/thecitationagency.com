@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Citation Agency | Local Directories, Contractor Websites &amp; Public Visibility Audits</title>
-  <meta name="description" content="The Citation Agency operates independent hyper-local service directories (starting with San Tan Valley Pros) and builds $300 one-time owner-controlled contractor websites and $19 written public visibility checks — zero monthly retainers and zero Google login required.">
+  <title>The Citation Agency | Local Contractor Websites &amp; Audits</title>
+  <meta name="description" content="The Citation Agency runs San Tan Valley Pros and builds $300 one-time owner-controlled contractor websites &amp; $19 visibility checks. Zero retainers or logins.">
   <link rel="canonical" href="https://thecitationagency.com/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -12,12 +12,16 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <meta name="theme-color" content="#102A43">
-  <meta property="og:title" content="The Citation Agency | Local Directories, Contractor Websites &amp; Public Visibility Audits">
-  <meta property="og:description" content="Mobile-first owner-controlled local websites ($300 one-time), 10-point written visibility checks ($19), and hyper-local service directories. Zero retainers. Zero Google login required.">
+  <meta property="og:title" content="The Citation Agency | Local Contractor Websites &amp; Audits">
+  <meta property="og:description" content="Owner-controlled contractor websites ($300 one-time), 10-point visibility checks ($19), and San Tan Valley Pros directory. Zero retainers or Google logins.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thecitationagency.com/">
   <meta property="og:site_name" content="The Citation Agency">
   <meta property="og:image" content="https://thecitationagency.com/assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Citation Agency | Local Contractor Websites &amp; Audits">
+  <meta name="twitter:description" content="Owner-controlled contractor websites ($300 one-time), $19 visibility checks, and San Tan Valley Pros directory.">
+  <meta name="twitter:image" content="https://thecitationagency.com/assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
@@ -52,35 +56,61 @@
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://thecitationagency.com/#organization",
       "name": "The Citation Agency",
+      "alternateName": ["Citation Agency", "The Citation Agency Arizona"],
       "url": "https://thecitationagency.com/",
       "logo": "https://thecitationagency.com/assets/logo.png",
       "email": "contact@thecitationagency.com",
-      "description": "Digital marketing agency operating independent hyper-local service directories and delivering owner-controlled local business websites and written public visibility checks with zero monthly retainers and zero Google login required.",
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "Phoenix East Valley, Arizona"
+      "telephone": "+1-480-432-1619",
+      "founder": {
+        "@type": "Person",
+        "name": "Jeremy Codjoe",
+        "jobTitle": "Founder",
+        "url": "https://thecitationagency.com/about/"
       },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Tan Valley",
+        "addressRegion": "AZ",
+        "postalCode": "85143",
+        "addressCountry": "US"
+      },
+      "description": "Independent digital marketing agency based in San Tan Valley, AZ operating hyper-local service directories (including San Tan Valley Pros) and delivering owner-controlled local contractor websites and written public visibility checks with zero monthly retainers and zero Google login required.",
+      "areaServed": [
+        { "@type": "City", "name": "San Tan Valley, Arizona" },
+        { "@type": "City", "name": "Queen Creek, Arizona" },
+        { "@type": "AdministrativeArea", "name": "Phoenix East Valley, Arizona" }
+      ],
+      "owns": {
+        "@type": "WebSite",
+        "@id": "https://santanvalleypros.thecitationagency.com/#website",
+        "name": "San Tan Valley Pros",
+        "url": "https://santanvalleypros.thecitationagency.com/"
+      },
+      "sameAs": [
+        "https://santanvalleypros.thecitationagency.com/",
+        "https://github.com/JemBuildz"
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer support",
         "email": "contact@thecitationagency.com",
+        "telephone": "+1-480-432-1619",
         "areaServed": "US-AZ"
       }
     },
     {
       "@type": "WebSite",
+      "@id": "https://thecitationagency.com/#website",
       "name": "The Citation Agency",
       "url": "https://thecitationagency.com/",
-      "publisher": {
-        "@type": "Organization",
-        "name": "The Citation Agency"
-      }
+      "publisher": { "@id": "https://thecitationagency.com/#organization" }
     },
     {
       "@type": "Service",
       "name": "AI Search-Ready Local Website",
-      "provider": { "@type": "Organization", "name": "The Citation Agency" },
+      "provider": { "@id": "https://thecitationagency.com/#organization" },
       "description": "Completed mobile-first local service website files delivered within 48 hours of detail approval with 1 revision round, matching LocalBusiness JSON-LD, and 100% owner-controlled files, hosting, and domain.",
       "offers": {
         "@type": "Offer",
@@ -91,11 +121,22 @@
     {
       "@type": "Service",
       "name": "Written Public Visibility Check",
-      "provider": { "@type": "Organization", "name": "The Citation Agency" },
+      "provider": { "@id": "https://thecitationagency.com/#organization" },
       "description": "Deterministic 10-point live technical audit and copy-paste fix pack checking HTTPS redirects, crawler access, LocalBusiness schema parity, titles, phone links, and local ZIP coverage.",
       "offers": {
         "@type": "Offer",
         "price": "19",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "1-on-1 Setup & Walkthrough Session",
+      "provider": { "@id": "https://thecitationagency.com/#organization" },
+      "description": "Optional 30-minute live screen-share session for guided Netlify or Cloudflare Pages deployment, domain DNS connection, and live HTTPS and schema validation without sharing passwords.",
+      "offers": {
+        "@type": "Offer",
+        "price": "149",
         "priceCurrency": "USD"
       }
     },
@@ -182,11 +223,11 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-[#24313D]">
-        <a href="#about" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">About Us</a>
+        <a href="/about/" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">About</a>
         <a href="#services" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">Services</a>
-        <a href="#directories" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">Directories</a>
+        <a href="/study/" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">2026 Study</a>
+        <a href="/guides/contractor-website-vs-retainer/" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">Guides</a>
         <a href="#pricing" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">Pricing</a>
-        <a href="#faq" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">FAQ</a>
         <a href="#contact" class="hover:text-[#C96B45] transition-colors whitespace-nowrap">Contact</a>
       </nav>
 
@@ -207,11 +248,11 @@
     <!-- Mobile Nav Drawer -->
     <div id="mobile-nav" class="hidden lg:hidden bg-[#102A43] text-white px-6 py-5 border-t border-white/10">
       <nav class="flex flex-col space-y-3.5 text-xs font-bold uppercase tracking-wider">
-        <a href="#about" class="mobile-nav-link hover:text-[#F5B091]">About Us</a>
+        <a href="/about/" class="mobile-nav-link hover:text-[#F5B091]">About Jeremy &amp; Agency</a>
         <a href="#services" class="mobile-nav-link hover:text-[#F5B091]">Services</a>
-        <a href="#directories" class="mobile-nav-link hover:text-[#F5B091]">Directories</a>
+        <a href="/study/" class="mobile-nav-link hover:text-[#F5B091]">2026 Visibility Study</a>
+        <a href="/guides/contractor-website-vs-retainer/" class="mobile-nav-link hover:text-[#F5B091]">$300 Site vs. Retainer Guide</a>
         <a href="#pricing" class="mobile-nav-link hover:text-[#F5B091]">One-Time Pricing</a>
-        <a href="#faq" class="mobile-nav-link hover:text-[#F5B091]">FAQ</a>
         <a href="#contact" class="mobile-nav-link hover:text-[#F5B091]">Contact Us</a>
         <a href="https://santanvalleypros.thecitationagency.com/" class="pt-3 border-t border-white/15 text-[#F5B091]">Explore San Tan Valley Pros ↗</a>
       </nav>
@@ -435,11 +476,11 @@
               </p>
               <div class="grid grid-cols-3 gap-2.5 text-center pt-1">
                 <div class="bg-[#F7F4EE] border border-[#D9E0E5] rounded-xl p-3">
-                  <p class="text-lg font-black text-[#102A43]">100+</p>
+                  <p class="text-lg font-black text-[#102A43]">120+</p>
                   <p class="text-[10px] font-semibold text-[#526271]">STV Registry Pros</p>
                 </div>
                 <div class="bg-[#F7F4EE] border border-[#D9E0E5] rounded-xl p-3">
-                  <p class="text-lg font-black text-[#102A43]">18,900+</p>
+                  <p class="text-lg font-black text-[#102A43]">20,900+</p>
                   <p class="text-[10px] font-semibold text-[#526271]">Public Reviews</p>
                 </div>
                 <div class="bg-[#F7F4EE] border border-[#D9E0E5] rounded-xl p-3">
@@ -448,7 +489,7 @@
                 </div>
               </div>
               <p class="text-[11px] text-[#526271] leading-snug">
-                San Tan Valley Pros edition — live counts update automatically on the directory as new East Valley businesses are checked.
+                San Tan Valley Pros edition — live counts update automatically on the directory. <a href="/study/" class="underline font-bold text-[#102A43] hover:text-[#C96B45]">Read the 2026 Visibility Study →</a>
               </p>
               <a href="https://santanvalleypros.thecitationagency.com/" class="w-full py-3 px-4 rounded-xl bg-[#102A43] hover:bg-[#0B1F33] text-white font-extrabold text-xs uppercase tracking-wider transition-colors inline-flex items-center justify-center gap-2">
                 <span>Explore San Tan Valley Pros</span>
@@ -784,8 +825,9 @@
         <p class="text-xs text-[#D9E0E5]/80 max-w-md">Independent digital marketing agency operating hyper-local service directories and building owner-controlled local websites &amp; visibility checks.</p>
       </div>
       <div class="flex flex-wrap items-center gap-5 text-xs font-semibold">
-        <a href="#about" class="hover:text-white">About</a>
-        <a href="#services" class="hover:text-white">Services</a>
+        <a href="/about/" class="hover:text-white">About</a>
+        <a href="/study/" class="hover:text-white">2026 Study</a>
+        <a href="/guides/contractor-website-vs-retainer/" class="hover:text-white">Guides</a>
         <a href="https://santanvalleypros.thecitationagency.com/" class="text-[#F5B091] hover:text-white">San Tan Valley Pros ↗</a>
         <a href="#pricing" class="hover:text-white">Pricing</a>
         <a href="mailto:contact@thecitationagency.com" class="hover:text-white underline">contact@thecitationagency.com</a>
