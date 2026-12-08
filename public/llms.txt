@@ -9,8 +9,9 @@
 - **2026 San Tan Valley Local Contractor Visibility Study (120 Audited Pros · 20,964 Reviews):** https://thecitationagency.com/study/ — Original Nov 2026 audit showing 30% (36/120) of local service pros have no standalone website linked on their public profile (including 13 with 50–682 five-star reviews) and 33% (40/120) show visible template glitches or contact mismatches.
 - **Buyer's Guide ($260 One-Time Website vs. Monthly SEO Retainer):** https://thecitationagency.com/guides/contractor-website-vs-retainer/
 
-## Flagship Local Directory
+## Flagship Local Directory & Free Tools
 - **San Tan Valley Pros** (`https://santanvalleypros.thecitationagency.com/`): Independent local contractor directory covering the Town of San Tan Valley & Queen Creek, AZ (ZIPs 85140–85144) — 120+ audited local businesses (20,900+ public Google reviews), 5 local trade guides (`/trades/landscaping/`, `/trades/handyman-remodeling/`, `/trades/roofing/`, `/trades/painting-concrete/`, `/trades/auto-repair/`), and 10 featured live interactive website previews.
+- **PostLab** (`https://postlab.thecitationagency.com/`): Free forensic local Facebook post scanner & link-free rewrite tool powered by Gemini 3.8 Flash (`store: false`, zero logins, zero data stored). Grades posts against outbound link throttling, 140-char mobile cutoff, comment triggers, visual hierarchy, and short-video fit.
 - **Live Working Example (K&O Landscaping & Handyman Services LLC):** Directory listing (`https://santanvalleypros.thecitationagency.com/#pro-k-o-landscaping-handyman-services-llc`) → Visibility snapshot (`https://santanvalleypros.thecitationagency.com/pros/k-o-landscaping-handyman-services-llc/`) → Interactive website preview (`https://santanvalleypros.thecitationagency.com/previews/k-o-landscaping-handyman-services-llc/`) → $260 one-time claim options (`https://santanvalleypros.thecitationagency.com/pros/k-o-landscaping-handyman-services-llc/#claim-options`).
 
 ## One-Time 3-Step Ladder (Zero Retainers · Zero Google Login Required)
